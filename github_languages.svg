@@ -52,97 +52,97 @@
 
   <text x="58" y="122" class="panel-title">LANGUAGE DISTRIBUTION</text>
   <text x="1142" y="122" class="panel-note" text-anchor="end">
-    12 languages · 889,391 bytes
+    13 languages · 913,483 bytes
   </text>
   <path d="M58 137H1142" stroke="#293747"/>
-  <rect x="58.0" y="142" width="505.3" height="8" fill="#4CA8D8"/>
-<rect x="563.3" y="142" width="185.3" height="8" fill="#D4AF37"/>
-<rect x="748.6" y="142" width="101.5" height="8" fill="#E34B4B"/>
-<rect x="850.1" y="142" width="61.4" height="8" fill="#82C7C4"/>
-<rect x="911.5" y="142" width="48.6" height="8" fill="#A98BDD"/>
-<rect x="960.0" y="142" width="48.0" height="8" fill="#E29D69"/>
-<rect x="1008.0" y="142" width="44.5" height="8" fill="#6FBA83"/>
-<rect x="1052.5" y="142" width="25.4" height="8" fill="#C77E9B"/>
-<rect x="1077.9" y="142" width="24.5" height="8" fill="#526273"/>
-<rect x="1102.4" y="142" width="22.1" height="8" fill="#4CA8D8"/>
-<rect x="1124.5" y="142" width="17.5" height="8" fill="#344252"/>
+  <rect x="58.0" y="142" width="492.0" height="8" fill="#4CA8D8"/>
+<rect x="550.0" y="142" width="180.4" height="8" fill="#D4AF37"/>
+<rect x="730.4" y="142" width="103.2" height="8" fill="#E34B4B"/>
+<rect x="833.6" y="142" width="62.6" height="8" fill="#82C7C4"/>
+<rect x="896.2" y="142" width="59.7" height="8" fill="#A98BDD"/>
+<rect x="955.9" y="142" width="46.7" height="8" fill="#E29D69"/>
+<rect x="1002.7" y="142" width="43.3" height="8" fill="#6FBA83"/>
+<rect x="1046.0" y="142" width="24.7" height="8" fill="#C77E9B"/>
+<rect x="1070.7" y="142" width="23.9" height="8" fill="#526273"/>
+<rect x="1094.5" y="142" width="21.5" height="8" fill="#4CA8D8"/>
+<rect x="1116.1" y="142" width="25.9" height="8" fill="#344252"/>
 
             <circle cx="68" cy="210" r="3.5" fill="#4CA8D8"/>
             <text x="80" y="214" class="language-name">Tcl</text>
             <rect x="209" y="204" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="209" y="204"
-                  width="125.9" height="5" rx="2.5"
+                  width="122.5" height="5" rx="2.5"
                   fill="#4CA8D8"/>
             <text x="564" y="214" class="language-percent"
-                  text-anchor="end">46.6%</text>
+                  text-anchor="end">45.4%</text>
 
             <circle cx="68" cy="248" r="3.5" fill="#D4AF37"/>
             <text x="80" y="252" class="language-name">Verilog</text>
             <rect x="209" y="242" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="209" y="242"
-                  width="46.2" height="5" rx="2.5"
+                  width="44.9" height="5" rx="2.5"
                   fill="#D4AF37"/>
             <text x="564" y="252" class="language-percent"
-                  text-anchor="end">17.1%</text>
+                  text-anchor="end">16.6%</text>
 
             <circle cx="68" cy="286" r="3.5" fill="#E34B4B"/>
             <text x="80" y="290" class="language-name">Python</text>
             <rect x="209" y="280" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="209" y="280"
-                  width="25.3" height="5" rx="2.5"
+                  width="25.7" height="5" rx="2.5"
                   fill="#E34B4B"/>
             <text x="564" y="290" class="language-percent"
-                  text-anchor="end">9.4%</text>
+                  text-anchor="end">9.5%</text>
 
             <circle cx="68" cy="324" r="3.5" fill="#82C7C4"/>
-            <text x="80" y="328" class="language-name">C</text>
+            <text x="80" y="328" class="language-name">TeX</text>
             <rect x="209" y="318" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="209" y="318"
-                  width="15.3" height="5" rx="2.5"
+                  width="15.6" height="5" rx="2.5"
                   fill="#82C7C4"/>
             <text x="564" y="328" class="language-percent"
-                  text-anchor="end">5.7%</text>
+                  text-anchor="end">5.8%</text>
 
             <circle cx="68" cy="362" r="3.5" fill="#A98BDD"/>
-            <text x="80" y="366" class="language-name">TeX</text>
+            <text x="80" y="366" class="language-name">C</text>
             <rect x="209" y="356" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="209" y="356"
-                  width="12.1" height="5" rx="2.5"
+                  width="14.9" height="5" rx="2.5"
                   fill="#A98BDD"/>
             <text x="564" y="366" class="language-percent"
-                  text-anchor="end">4.5%</text>
+                  text-anchor="end">5.5%</text>
 
             <circle cx="624" cy="210" r="3.5" fill="#E29D69"/>
             <text x="636" y="214" class="language-name">HTML</text>
             <rect x="765" y="204" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="765" y="204"
-                  width="12.0" height="5" rx="2.5"
+                  width="11.6" height="5" rx="2.5"
                   fill="#E29D69"/>
             <text x="1120" y="214" class="language-percent"
-                  text-anchor="end">4.4%</text>
+                  text-anchor="end">4.3%</text>
 
             <circle cx="624" cy="248" r="3.5" fill="#6FBA83"/>
             <text x="636" y="252" class="language-name">JavaScript</text>
             <rect x="765" y="242" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="765" y="242"
-                  width="11.1" height="5" rx="2.5"
+                  width="10.8" height="5" rx="2.5"
                   fill="#6FBA83"/>
             <text x="1120" y="252" class="language-percent"
-                  text-anchor="end">4.1%</text>
+                  text-anchor="end">4.0%</text>
 
             <circle cx="624" cy="286" r="3.5" fill="#C77E9B"/>
             <text x="636" y="290" class="language-name">SystemVerilog</text>
             <rect x="765" y="280" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="765" y="280"
-                  width="6.3" height="5" rx="2.5"
+                  width="6.1" height="5" rx="2.5"
                   fill="#C77E9B"/>
             <text x="1120" y="290" class="language-percent"
                   text-anchor="end">2.3%</text>
@@ -152,17 +152,17 @@
             <rect x="765" y="318" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="765" y="318"
-                  width="6.1" height="5" rx="2.5"
+                  width="5.9" height="5" rx="2.5"
                   fill="#526273"/>
             <text x="1120" y="328" class="language-percent"
-                  text-anchor="end">2.3%</text>
+                  text-anchor="end">2.2%</text>
 
             <circle cx="624" cy="362" r="3.5" fill="#4CA8D8"/>
             <text x="636" y="366" class="language-name">C++</text>
             <rect x="765" y="356" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="765" y="356"
-                  width="5.5" height="5" rx="2.5"
+                  width="5.4" height="5" rx="2.5"
                   fill="#4CA8D8"/>
             <text x="1120" y="366" class="language-percent"
                   text-anchor="end">2.0%</text>
@@ -172,10 +172,10 @@
             <rect x="765" y="394" width="270" height="5" rx="2.5"
                   fill="#263342"/>
             <rect x="765" y="394"
-                  width="4.4" height="5" rx="2.5"
+                  width="6.5" height="5" rx="2.5"
                   fill="#526273"/>
             <text x="1120" y="404" class="language-percent"
-                  text-anchor="end">1.6%</text>
+                  text-anchor="end">2.4%</text>
   <path d="M58 429H1142" stroke="#293747"/>
   <text x="58" y="449" class="panel-note">
     TOP 10 LANGUAGES BY SIZE · PUBLIC, NON-FORK REPOSITORIES
