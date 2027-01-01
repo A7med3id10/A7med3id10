@@ -45,7 +45,7 @@
           stroke="#D4AF37" stroke-width=".7" opacity=".35"/>
   </g>
   <text x="34" y="46" class="title">AHMED EID <tspan fill="#D4AF37">/</tspan> PROFILE METRICS</text>
-  <text x="35" y="68" class="subtitle">ENGINEERING ACTIVITY  ·  2026 PROFILE DATA</text>
+  <text x="35" y="68" class="subtitle">ENGINEERING ACTIVITY  ·  2027 PROFILE DATA</text>
   <path d="M34 84H1166" stroke="url(#wave)" stroke-width="2" opacity=".85"/>
   <path class="pulse-wave" d="M34 89 C180 81 265 98 405 88 S640 80 770 90 S1010 97 1166 85"
         fill="none" stroke="#D4AF37" stroke-width="1" opacity=".32"/>
@@ -63,7 +63,7 @@
             stroke="#263342" stroke-width="1"/>
       <rect x="316" y="118" width="3" height="50" rx="1.5" fill="#4CA8D8"/>
       <text x="333" y="136" class="metric-label">Contributions this year</text>
-      <text x="333" y="161" class="metric-value">114</text>
+      <text x="333" y="161" class="metric-value">0</text>
       <circle cx="566" cy="127" r="2" fill="#4CA8D8" opacity=".8"/>
     </g>
     <g class="metric-tile" style="animation-delay:0.70s">
@@ -71,7 +71,7 @@
             stroke="#263342" stroke-width="1"/>
       <rect x="600" y="118" width="3" height="50" rx="1.5" fill="#E34B4B"/>
       <text x="617" y="136" class="metric-label">Last 28 days</text>
-      <text x="617" y="161" class="metric-value">33</text>
+      <text x="617" y="161" class="metric-value">27</text>
       <circle cx="850" cy="127" r="2" fill="#E34B4B" opacity=".8"/>
     </g>
     <g class="metric-tile" style="animation-delay:1.05s">
@@ -159,7 +159,7 @@
             stroke="#263342" stroke-width="1"/>
       <rect x="316" y="364" width="3" height="50" rx="1.5" fill="#4CA8D8"/>
       <text x="333" y="382" class="metric-label">Avg. daily contributions</text>
-      <text x="333" y="407" class="metric-value">1.2</text>
+      <text x="333" y="407" class="metric-value">1.0</text>
       <circle cx="566" cy="373" r="2" fill="#4CA8D8" opacity=".8"/>
     </g>
     <g class="metric-tile" style="animation-delay:0.70s">
@@ -167,7 +167,7 @@
             stroke="#263342" stroke-width="1"/>
       <rect x="600" y="364" width="3" height="50" rx="1.5" fill="#E34B4B"/>
       <text x="617" y="382" class="metric-label">Commits this year</text>
-      <text x="617" y="407" class="metric-value">98</text>
+      <text x="617" y="407" class="metric-value">0</text>
       <circle cx="850" cy="373" r="2" fill="#E34B4B" opacity=".8"/>
     </g>
     <g class="metric-tile" style="animation-delay:1.05s">
@@ -175,9 +175,9 @@
             stroke="#263342" stroke-width="1"/>
       <rect x="884" y="364" width="3" height="50" rx="1.5" fill="#D4AF37"/>
       <text x="901" y="382" class="metric-label">PR reviews this year</text>
-      <text x="901" y="407" class="metric-value">3</text>
+      <text x="901" y="407" class="metric-value">0</text>
       <circle cx="1134" cy="373" r="2" fill="#D4AF37" opacity=".8"/>
     </g>
   <text x="34" y="448" class="panel-note">SOURCE: GITHUB GRAPHQL API · PUBLIC, NON-FORK REPOSITORIES</text>
-  <text x="1166" y="448" class="panel-note" text-anchor="end">2026-12-31 UTC</text>
+  <text x="1166" y="448" class="panel-note" text-anchor="end">2027-01-01 UTC</text>
 </svg>

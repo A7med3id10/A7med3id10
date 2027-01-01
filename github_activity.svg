@@ -45,36 +45,36 @@
           stroke="#D4AF37" stroke-width=".7" opacity=".35"/>
   </g>
   <text x="34" y="46" class="title">AHMED EID <tspan fill="#D4AF37">/</tspan> CONTRIBUTION ACTIVITY</text>
-  <text x="35" y="68" class="subtitle">ENGINEERING ACTIVITY  ·  2026 PROFILE DATA</text>
+  <text x="35" y="68" class="subtitle">ENGINEERING ACTIVITY  ·  2027 PROFILE DATA</text>
   <path d="M34 84H1166" stroke="url(#wave)" stroke-width="2" opacity=".85"/>
   <path class="pulse-wave" d="M34 89 C180 81 265 98 405 88 S640 80 770 90 S1010 97 1166 85"
         fill="none" stroke="#D4AF37" stroke-width="1" opacity=".32"/>
 
   <text x="58" y="122" class="panel-title">DAILY CONTRIBUTIONS</text>
-  <text x="1142" y="122" class="panel-note" text-anchor="end">LAST 28 DAYS · 2026-12-31 UTC</text>
+  <text x="1142" y="122" class="panel-note" text-anchor="end">LAST 28 DAYS · 2027-01-01 UTC</text>
   <path d="M58 137H1142" stroke="#293747"/>
-  <rect x="58.0" y="191.5" width="32.9" height="106.5" rx="2" fill="#4CA8D8" opacity=".88"><title>6 contributions</title></rect>
-<rect x="96.9" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
-<rect x="135.9" y="280.2" width="32.9" height="17.8" rx="2" fill="#4CA8D8" opacity=".88"><title>1 contributions</title></rect>
-<rect x="174.8" y="262.5" width="32.9" height="35.5" rx="2" fill="#4CA8D8" opacity=".88"><title>2 contributions</title></rect>
+  <rect x="58.0" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
+<rect x="96.9" y="280.2" width="32.9" height="17.8" rx="2" fill="#4CA8D8" opacity=".88"><title>1 contributions</title></rect>
+<rect x="135.9" y="262.5" width="32.9" height="35.5" rx="2" fill="#4CA8D8" opacity=".88"><title>2 contributions</title></rect>
+<rect x="174.8" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="213.7" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="252.6" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="291.6" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
-<rect x="330.5" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
+<rect x="330.5" y="244.8" width="32.9" height="53.2" rx="2" fill="#4CA8D8" opacity=".88"><title>3 contributions</title></rect>
 <rect x="369.4" y="244.8" width="32.9" height="53.2" rx="2" fill="#4CA8D8" opacity=".88"><title>3 contributions</title></rect>
 <rect x="408.4" y="244.8" width="32.9" height="53.2" rx="2" fill="#4CA8D8" opacity=".88"><title>3 contributions</title></rect>
-<rect x="447.3" y="244.8" width="32.9" height="53.2" rx="2" fill="#4CA8D8" opacity=".88"><title>3 contributions</title></rect>
-<rect x="486.2" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
-<rect x="525.1" y="280.2" width="32.9" height="17.8" rx="2" fill="#4CA8D8" opacity=".88"><title>1 contributions</title></rect>
+<rect x="447.3" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
+<rect x="486.2" y="280.2" width="32.9" height="17.8" rx="2" fill="#4CA8D8" opacity=".88"><title>1 contributions</title></rect>
+<rect x="525.1" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="564.1" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="603.0" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="641.9" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
-<rect x="680.9" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
-<rect x="719.8" y="244.8" width="32.9" height="53.2" rx="2" fill="#4CA8D8" opacity=".88"><title>3 contributions</title></rect>
-<rect x="758.7" y="262.5" width="32.9" height="35.5" rx="2" fill="#4CA8D8" opacity=".88"><title>2 contributions</title></rect>
-<rect x="797.6" y="280.2" width="32.9" height="17.8" rx="2" fill="#4CA8D8" opacity=".88"><title>1 contributions</title></rect>
-<rect x="836.6" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
-<rect x="875.5" y="156.0" width="32.9" height="142.0" rx="2" fill="#D4AF37" opacity=".88"><title>8 contributions</title></rect>
+<rect x="680.9" y="244.8" width="32.9" height="53.2" rx="2" fill="#4CA8D8" opacity=".88"><title>3 contributions</title></rect>
+<rect x="719.8" y="262.5" width="32.9" height="35.5" rx="2" fill="#4CA8D8" opacity=".88"><title>2 contributions</title></rect>
+<rect x="758.7" y="280.2" width="32.9" height="17.8" rx="2" fill="#4CA8D8" opacity=".88"><title>1 contributions</title></rect>
+<rect x="797.6" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
+<rect x="836.6" y="156.0" width="32.9" height="142.0" rx="2" fill="#D4AF37" opacity=".88"><title>8 contributions</title></rect>
+<rect x="875.5" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="914.4" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="953.4" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
 <rect x="992.3" y="295.0" width="32.9" height="3.0" rx="2" fill="#4CA8D8" opacity=".88"><title>0 contributions</title></rect>
@@ -84,25 +84,25 @@
   <path d="M58 304H1142" stroke="#526273" stroke-width=".8"/>
   <text x="58" y="324" class="panel-note">28 DAYS AGO</text>
   <text x="1142" y="324" class="panel-note" text-anchor="end">TODAY</text>
-  <text x="58" y="356" class="panel-title">YEARLY CONTRIBUTION BREAKDOWN · 2026</text>
+  <text x="58" y="356" class="panel-title">YEARLY CONTRIBUTION BREAKDOWN · 2027</text>
   
             <g class="metric-tile" style="animation-delay:0.00s">
             <rect x="58" y="374" width="204" height="58" rx="8"
                   fill="#101722" stroke="#263342"/>
             <text x="72" y="398" class="panel-note">Commits</text>
-            <text x="72" y="420" class="breakdown-value">98</text>
+            <text x="72" y="420" class="breakdown-value">0</text>
             </g>
             <g class="metric-tile" style="animation-delay:0.30s">
             <rect x="276" y="374" width="204" height="58" rx="8"
                   fill="#101722" stroke="#263342"/>
             <text x="290" y="398" class="panel-note">Pull requests</text>
-            <text x="290" y="420" class="breakdown-value">8</text>
+            <text x="290" y="420" class="breakdown-value">0</text>
             </g>
             <g class="metric-tile" style="animation-delay:0.60s">
             <rect x="494" y="374" width="204" height="58" rx="8"
                   fill="#101722" stroke="#263342"/>
             <text x="508" y="398" class="panel-note">PR reviews</text>
-            <text x="508" y="420" class="breakdown-value">3</text>
+            <text x="508" y="420" class="breakdown-value">0</text>
             </g>
             <g class="metric-tile" style="animation-delay:0.90s">
             <rect x="712" y="374" width="204" height="58" rx="8"
@@ -114,9 +114,9 @@
             <rect x="930" y="374" width="204" height="58" rx="8"
                   fill="#101722" stroke="#263342"/>
             <text x="944" y="398" class="panel-note">Repositories</text>
-            <text x="944" y="420" class="breakdown-value">5</text>
+            <text x="944" y="420" class="breakdown-value">0</text>
             </g>
   <text x="58" y="462" class="panel-note">
-    33 contributions in the last 28 days
+    27 contributions in the last 28 days
   </text>
 </svg>
